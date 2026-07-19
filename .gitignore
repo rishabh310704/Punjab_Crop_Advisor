@@ -1,0 +1,14 @@
+# Environments
+venv/
+env/
+.venv/
+
+# Cache and compiled files
+__pycache__/
+*.pyc
+
+# Secrets (like where your API keys should go!)
+.env
+
+# Datasets (if you have huge CSV or image folders for your crop project)
+*.csv
